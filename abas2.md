@@ -1,6 +1,4 @@
-## 2.1. Группировка тем главы 2 по разделам, теории и практикам
 
-Темы главы 2 сгруппированы по пяти разделам. Для каждой темы выделены теория (знания) и практики (умения). Формулировки привязаны к содержанию главы 2 и к сведениям об объекте из главы 1 (SCADA TRACE MODE, ПЛК, МПЦ, Astra Linux SE, Windows Server, VMware, Kaspersky Industrial CyberSecurity, «Аккорд-Х», RuBackup, ViPNet Coordinator HW, Solar, Modbus TCP/RTU).
 
 ### Структура группировки
 
